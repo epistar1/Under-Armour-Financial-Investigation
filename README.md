@@ -61,7 +61,7 @@ Identifies working capital anomalies, persistent quarterly warning signals, and 
 
 Compares reported and hypothetical revenue growth using a retrospective scenario based on the SEC's 2021 findings.
 
-[Download Tableau Package Workbook](05_Tableau_Dashboards/Workbook/Under_Armour_Financial_Investigation.twb)
+[Download Tableau Package Workbook](./05_Tableau_Dashboards/Workbook/Under_Armour_Financial_Investigation.twbx)
 
 ## Repository Structure
 
