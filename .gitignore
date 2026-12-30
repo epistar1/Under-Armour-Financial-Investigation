@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Renviron
+.Rproj.user/
+.env
+.env.*
+.vscode/
+Thumbs.db
+desktop.ini
